@@ -1008,6 +1008,13 @@
         "locations": "",
         "number": 12,
         "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Ng, N",
+        "locations": "",
+        "number": 13,
+        "times": "A"
       }
     ],
     "comment": "",
@@ -3805,7 +3812,7 @@
         "instructor": "George, G / Refael, G",
         "locations": "B101 BBB\nB101 BBB\nB101 BBB",
         "number": 1,
-        "times": "MWF 10:00 - 10:55\nW 15:00 - 15:55\nR 14:30 - 16:25"
+        "times": "MWF 10:00 - 10:55\nW 15:00 - 15:55\nR 19:00 - 20:25"
       }
     ],
     "comment": "",
@@ -4094,6 +4101,31 @@
     "rating": "4.60 +/- 0.66",
     "true_units": "About Right",
     "link": "https://access.caltech.edu/tqfr/reports/show_report?survey_id=58&term_id=559&division_id=80424&department_id=114&offering_id=95926&track_id=95926-Default"
+  },
+  "246579550": {
+    "id": 246579550,
+    "name": "Applied Physics and Materials Science Lecture Series",
+    "number": "APh/MS 117 b",
+    "sections": [
+      {
+        "grades": "",
+        "instructor": "Falson, J",
+        "locations": "147 NYS",
+        "number": 1,
+        "times": "W 16:15 - 17:15"
+      }
+    ],
+    "comment": "",
+    "units": [
+      1,
+      0,
+      0
+    ],
+    "description": "",
+    "prerequisites": "",
+    "rating": "",
+    "true_units": "",
+    "link": ""
   },
   "249232344": {
     "id": 249232344,
@@ -6068,6 +6100,13 @@
         "locations": "",
         "number": 2,
         "times": "A"
+      },
+      {
+        "grades": "LETTER",
+        "instructor": "Sebens, C",
+        "locations": "",
+        "number": 3,
+        "times": "A"
       }
     ],
     "comment": "Instructor permission required prior to registering",
@@ -7791,13 +7830,13 @@
     "sections": [
       {
         "grades": "",
-        "instructor": "Voorhees, P",
+        "instructor": "Staff",
         "locations": "104 WAT",
         "number": 1,
         "times": "TR 10:30 - 11:55"
       }
     ],
-    "comment": "",
+    "comment": "Course Cancelled",
     "units": [
       3,
       0,
@@ -9392,13 +9431,13 @@
     "sections": [
       {
         "grades": "",
-        "instructor": "Fultz, B",
+        "instructor": "Staff",
         "locations": "104 WAT",
         "number": 1,
         "times": "TR 13:00 - 14:25"
       }
     ],
-    "comment": "",
+    "comment": "Course Cancelled",
     "units": [
       3,
       0,
@@ -9459,6 +9498,31 @@
     "rating": "4.92 +/- 0.32",
     "true_units": "4",
     "link": "https://access.caltech.edu/tqfr/reports/show_report?survey_id=45&term_id=546&division_id=80424&department_id=114&offering_id=85917&track_id=85917-Default"
+  },
+  "701811493": {
+    "id": 701811493,
+    "name": "Electronic and Crystal Structure of Materials",
+    "number": "MS 131",
+    "sections": [
+      {
+        "grades": "",
+        "instructor": "Bernardi, M",
+        "locations": "104 WAT",
+        "number": 1,
+        "times": "TR 13:00 - 14:25"
+      }
+    ],
+    "comment": "",
+    "units": [
+      3,
+      0,
+      6
+    ],
+    "description": "Electronic states in atoms and molecules. Born-Oppenheimer approximation. Crystal structure, including databases and visualization. Reciprocal space and Brillouin zone. Band theory using tight binding and plane waves. Introduction to density functional theory. Bonding and electronic structure in metals, semiconductors, ionic crystals, and complex oxides. Symmetry in materials: point groups, space groups, and time-reversal symmetry. Physical properties of crystals and their tensor representation. Introduction to correlated and topological quantum materials.",
+    "prerequisites": "graduate standing or introductory quantum mechanics.",
+    "rating": "4.41 +/- 0.72",
+    "true_units": "About Right",
+    "link": "https://access.caltech.edu/tqfr/reports/show_report?survey_id=61&term_id=566&division_id=80425&department_id=141&offering_id=98301&track_id=98301-Default"
   },
   "705436629": {
     "id": 705436629,
@@ -9667,13 +9731,13 @@
     "sections": [
       {
         "grades": "PASS-FAIL",
-        "instructor": "Bellan, P",
+        "instructor": "Staff",
         "locations": "104 WAT",
         "number": 1,
         "times": "M 12:00 - 12:55"
       }
     ],
-    "comment": "",
+    "comment": "Course Cancelled",
     "units": [
       2,
       0,
@@ -12186,7 +12250,7 @@
         "instructor": "Rees, D / Blake, G",
         "locations": "B101 BBB\nB101 BBB\n222 RSC",
         "number": 1,
-        "times": "MW 09:00 - 09:55\nM 16:00 - 16:55\nT 09:00 - 11:55"
+        "times": "MW 09:00 - 09:55\nM 19:30 - 20:25\nT 09:00 - 11:55"
       }
     ],
     "comment": "",
@@ -12297,13 +12361,13 @@
     "sections": [
       {
         "grades": "PASS-FAIL",
-        "instructor": "Falson, J",
+        "instructor": "Staff",
         "locations": "147 NYS",
         "number": 1,
         "times": "W 16:00 - 16:55"
       }
     ],
-    "comment": "",
+    "comment": "Course Cancelled",
     "units": [
       1,
       0,
@@ -14359,9 +14423,9 @@
       {
         "grades": "",
         "instructor": "Rothenberg, E",
-        "locations": "152 BRN",
+        "locations": "152 BRN\n152 BRN",
         "number": 1,
-        "times": "F 14:00 - 15:55"
+        "times": "F 14:00 - 15:55\nT 19:00 - 20:55"
       }
     ],
     "comment": "",
@@ -18785,7 +18849,7 @@
         "instructor": "Asimow, P",
         "locations": "B101 BBB\nB101 BBB",
         "number": 1,
-        "times": "F 09:00 - 09:55\nW 16:00 - 16:55"
+        "times": "F 09:00 - 09:55\nW 20:30 - 21:25"
       }
     ],
     "comment": "",
@@ -21864,6 +21928,13 @@
       },
       {
         "grades": "PASS-FAIL",
+        "instructor": "Voorhees, R",
+        "locations": "",
+        "number": 7,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
         "instructor": "Sternberg, P",
         "locations": "",
         "number": 8,
@@ -22021,6 +22092,13 @@
         "instructor": "Wold, B",
         "locations": "",
         "number": 30,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Fianu, I",
+        "locations": "",
+        "number": 31,
         "times": "A"
       },
       {
@@ -24934,6 +25012,31 @@
     "true_units": "Somewhat High",
     "link": "https://access.caltech.edu/tqfr/reports/show_report?survey_id=58&term_id=559&division_id=80425&department_id=129&offering_id=95945&track_id=95945-Default"
   },
+  "1931612776": {
+    "id": 1931612776,
+    "name": "Topics in Applied Physics and Materials Science",
+    "number": "APh/MS 110 b",
+    "sections": [
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Bellan, P",
+        "locations": "104 WAT",
+        "number": 1,
+        "times": "M 12:00 - 12:55"
+      }
+    ],
+    "comment": "",
+    "units": [
+      1,
+      0,
+      0
+    ],
+    "description": "",
+    "prerequisites": "",
+    "rating": "",
+    "true_units": "",
+    "link": ""
+  },
   "1935225177": {
     "id": 1935225177,
     "name": "Organic Chemistry",
@@ -25580,7 +25683,7 @@
         "instructor": "Newman, D / Bois, J",
         "locations": "B101 BBB\nB101 BBB\nB101 BBB",
         "number": 1,
-        "times": "M 15:00 - 15:55\nT 16:00 - 16:55\nR 16:30 - 17:25"
+        "times": "M 15:00 - 15:55\nW 19:30 - 20:25\nR 20:30 - 21:55"
       }
     ],
     "comment": "",
