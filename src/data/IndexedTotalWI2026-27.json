@@ -571,6 +571,13 @@
       },
       {
         "grades": "PASS-FAIL",
+        "instructor": "Nolan, T",
+        "locations": "",
+        "number": 47,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
         "instructor": "Zinn, K",
         "locations": "",
         "number": 49,
@@ -3578,7 +3585,7 @@
       },
       {
         "grades": "LETTER",
-        "instructor": "Staff",
+        "instructor": "Bernardi, M",
         "locations": "",
         "number": 10,
         "times": "A"
@@ -4108,7 +4115,7 @@
     "number": "APh/MS 117 b",
     "sections": [
       {
-        "grades": "",
+        "grades": "PASS-FAIL",
         "instructor": "Falson, J",
         "locations": "147 NYS",
         "number": 1,
@@ -5545,7 +5552,7 @@
     "sections": [
       {
         "grades": "",
-        "instructor": "Chung, S",
+        "instructor": "Murray, R",
         "locations": "213 ANB",
         "number": 1,
         "times": "MW 13:00 - 14:25"
@@ -6505,6 +6512,13 @@
         "instructor": "Greer, J",
         "locations": "",
         "number": 20,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Demirer, G",
+        "locations": "",
+        "number": 21,
         "times": "A"
       },
       {
@@ -7563,6 +7577,13 @@
         "instructor": "Lin, L",
         "locations": "",
         "number": 28,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Wu, K",
+        "locations": "",
+        "number": 29,
         "times": "A"
       }
     ],
@@ -9987,6 +10008,13 @@
         "instructor": "Camerer, C",
         "locations": "",
         "number": 5,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Sprenger, C",
+        "locations": "",
+        "number": 6,
         "times": "A"
       }
     ],
@@ -14322,13 +14350,13 @@
     "sections": [
       {
         "grades": "PASS-FAIL",
-        "instructor": "Hay, B",
+        "instructor": "Staff",
         "locations": "",
         "number": 1,
         "times": "A"
       }
     ],
-    "comment": "",
+    "comment": "Course Cancelled",
     "units": [
       0,
       0,
@@ -17076,6 +17104,13 @@
       },
       {
         "grades": "PASS-FAIL",
+        "instructor": "Wei, L",
+        "locations": "",
+        "number": 34,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
         "instructor": "Taboada, C",
         "locations": "",
         "number": 35,
@@ -18284,6 +18319,13 @@
       },
       {
         "grades": "PASS-FAIL",
+        "instructor": "Hsieh, D",
+        "locations": "",
+        "number": 41,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
         "instructor": "Lester, H",
         "locations": "",
         "number": 42,
@@ -18420,6 +18462,13 @@
         "instructor": "Voorhees, R",
         "locations": "",
         "number": 61,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Ozturk, S",
+        "locations": "",
+        "number": 62,
         "times": "A"
       },
       {
@@ -18924,6 +18973,13 @@
         "instructor": "Dennison, T",
         "locations": "",
         "number": 1,
+        "times": "A"
+      },
+      {
+        "grades": "LETTER",
+        "instructor": "Holland, J",
+        "locations": "",
+        "number": 2,
         "times": "A"
       }
     ],
@@ -20880,49 +20936,49 @@
     "sections": [
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "Lecture Hall BAX",
         "number": 1,
         "times": "MWF 09:00 - 09:55\nA"
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "275 RSC\nLecture Hall BAX",
         "number": 2,
         "times": "W 11:00 - 11:55\nMWF 09:00 - 09:55"
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "275 RSC\nLecture Hall BAX",
         "number": 3,
         "times": "W 13:00 - 13:55\nMWF 09:00 - 09:55"
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "275 RSC\nLecture Hall BAX",
         "number": 4,
         "times": "W 15:00 - 15:55\nMWF 09:00 - 09:55"
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "275 RSC\nLecture Hall BAX",
         "number": 5,
         "times": "W 19:00 - 19:55\nMWF 09:00 - 09:55"
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "B122 GTS\nLecture Hall BAX",
         "number": 6,
         "times": "W 19:00 - 19:55\nMWF 09:00 - 09:55"
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Nelson, H",
+        "instructor": "Nelson, H / Dingilian, K",
         "locations": "252 RSC\nLecture Hall BAX",
         "number": 7,
         "times": "W 19:00 - 19:55\nMWF 09:00 - 09:55"
