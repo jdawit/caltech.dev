@@ -22419,20 +22419,20 @@
     "sections": [
       {
         "grades": "PASS-FAIL",
-        "instructor": "Staff",
-        "locations": "",
+        "instructor": "Du, Y",
+        "locations": "142 KCK",
         "number": 1,
         "times": "OM,R 16:00 - 16:55"
       },
       {
         "grades": "PASS-FAIL",
         "instructor": "Kim, J",
-        "locations": "",
+        "locations": "340A CNRB",
         "number": 2,
         "times": "OM,F 16:00 - 16:55"
       }
     ],
-    "comment": "See Course Syllabi for Section Information",
+    "comment": "sec01:From Phase Separation to Molecular Computation: Physics and Information Processing in Multicomponent Liquids// sec02: Brain, Body, and Behavior: From Curiosity to Scientific Questions",
     "units": [
       1,
       0,
