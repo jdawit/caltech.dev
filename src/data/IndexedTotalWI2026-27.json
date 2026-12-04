@@ -3059,7 +3059,7 @@
         "instructor": "Tejada Lara, J / Kirschvink, J",
         "locations": "251 ARM",
         "number": 1,
-        "times": "TR 13:00 - 14:25"
+        "times": "TR 14:30 - 15:55"
       }
     ],
     "comment": "taught concurrently with Ge 104",
@@ -4509,13 +4509,13 @@
     "sections": [
       {
         "grades": "",
-        "instructor": "Factor, J",
+        "instructor": "Staff",
         "locations": "",
         "number": 1,
         "times": "R 19:00 - 21:55"
       }
     ],
-    "comment": "First class attendance is required to stay in class",
+    "comment": "Course Cancelled // First class attendance is required to stay in class",
     "units": [
       3,
       0,
@@ -13556,10 +13556,10 @@
         "instructor": "Stock, J",
         "locations": "",
         "number": 1,
-        "times": "A"
+        "times": "M 14:00 - 14:55"
       }
     ],
-    "comment": "",
+    "comment": "OM for Ge 106 on Monday, January 4 at 2:00 PM-2:55 PM",
     "units": [
       3,
       0,
@@ -13606,7 +13606,7 @@
         "instructor": "Tejada Lara, J / Kirschvink, J",
         "locations": "251 ARM",
         "number": 1,
-        "times": "TR 13:00 - 14:25"
+        "times": "TR 14:30 - 15:55"
       }
     ],
     "comment": "taught concurrently with Ge 11b",
@@ -21351,7 +21351,7 @@
         "times": "TR 13:00 - 14:25"
       }
     ],
-    "comment": "max enroll: 40 students // pass/fail for all first-year students and graded only for all non-first-year students",
+    "comment": "pass/fail for all first-year students and graded only for all non-first- year students",
     "units": [
       3,
       0,
@@ -23869,7 +23869,7 @@
         "instructor": "Brophy, B",
         "locations": "Ramo Auditorium BAX",
         "number": 1,
-        "times": "W 20:30 - 21:55"
+        "times": "M 19:30 - 20:55"
       }
     ],
     "comment": "",
