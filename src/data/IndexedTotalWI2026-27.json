@@ -13129,9 +13129,9 @@
       {
         "grades": "",
         "instructor": "Ross, Z",
-        "locations": "",
+        "locations": "165 SMD",
         "number": 1,
-        "times": "A"
+        "times": "TR 10:30 - 11:55"
       }
     ],
     "comment": "",
@@ -13554,12 +13554,12 @@
       {
         "grades": "",
         "instructor": "Stock, J",
-        "locations": "",
+        "locations": "256 SMD",
         "number": 1,
-        "times": "M 14:00 - 14:55"
+        "times": "OM,M 13:00 - 13:55"
       }
     ],
-    "comment": "OM for Ge 106 on Monday, January 4 at 2:00 PM-2:55 PM",
+    "comment": "OM for Ge 106 on Monday, January 4 at 1:00pm",
     "units": [
       3,
       0,
@@ -15740,9 +15740,9 @@
       {
         "grades": "",
         "instructor": "Knutson, H",
-        "locations": "",
+        "locations": "162 SMD",
         "number": 1,
-        "times": "A"
+        "times": "MWF 14:00 - 14:55"
       }
     ],
     "comment": "",
@@ -20604,10 +20604,10 @@
         "instructor": "Kirschvink, J",
         "locations": "251 ARM",
         "number": 1,
-        "times": "OM,M 17:00 - 17:55"
+        "times": "OM,R 17:00 - 17:55"
       }
     ],
-    "comment": "OM Monday, January 4, 2027",
+    "comment": "OM Thursday, January 14, 2027 at 5:00-5:55 PM, in 251 Arms",
     "units": [
       1,
       0,
@@ -21054,12 +21054,12 @@
       {
         "grades": "LETTER",
         "instructor": "Bucholz, C",
-        "locations": "267 ARM",
+        "locations": "267 ARM\n251 ARM",
         "number": 1,
-        "times": "W 16:00 - 16:55"
+        "times": "W 16:00 - 16:55\nOM,W 11:00 - 11:55"
       }
     ],
-    "comment": "",
+    "comment": "OM 1/6/27 at 11:00-11:55, class location will be 251 Arms",
     "units": [
       0,
       9,
@@ -21152,28 +21152,28 @@
     "number": "Ch 3 a",
     "sections": [
       {
-        "grades": "PASS-FAIL",
+        "grades": "",
         "instructor": "Mendez, J",
         "locations": "275 RSC\n275 RSC\n220 RSC",
         "number": 1,
         "times": "OM,M 13:00 - 13:55\nF 13:00 - 13:55\nT 08:00 - 10:55"
       },
       {
-        "grades": "PASS-FAIL",
+        "grades": "",
         "instructor": "Mendez, J",
         "locations": "275 RSC\n275 RSC\n220 RSC",
         "number": 2,
         "times": "OM,M 13:00 - 13:55\nF 13:00 - 13:55\nT 19:00 - 21:55"
       },
       {
-        "grades": "PASS-FAIL",
+        "grades": "",
         "instructor": "Mendez, J",
         "locations": "275 RSC\n275 RSC\n220 RSC",
         "number": 3,
         "times": "OM,M 13:00 - 13:55\nF 13:00 - 13:55\nR 08:00 - 10:55"
       },
       {
-        "grades": "PASS-FAIL",
+        "grades": "",
         "instructor": "Staff",
         "locations": "",
         "number": 4,
@@ -21373,6 +21373,13 @@
         "instructor": "Brown, W",
         "locations": "",
         "number": 1,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Jahner, J",
+        "locations": "",
+        "number": 2,
         "times": "A"
       }
     ],
