@@ -4435,9 +4435,9 @@
       {
         "grades": "PASS-FAIL",
         "instructor": "Niemeyer, G",
-        "locations": "104 ANB",
+        "locations": "105 ANB",
         "number": 9,
-        "times": "T 20:00 - 20:55"
+        "times": "M 20:00 - 20:55"
       }
     ],
     "comment": "OM, Tuesday, 1/5, 8:00-8:55PM, in 104 ANB",
@@ -5637,7 +5637,7 @@
         "instructor": "Rosakis, A",
         "locations": "133 GUG",
         "number": 1,
-        "times": "TR 09:00 - 10:25"
+        "times": "OM,T 11:00 - 11:55"
       }
     ],
     "comment": "",
@@ -7883,13 +7883,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Babecki, C",
-        "locations": "",
-        "number": 2,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Caniato, R",
         "locations": "",
         "number": 3,
@@ -8009,13 +8002,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Looi, S",
-        "locations": "",
-        "number": 20,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Makarov, N",
         "locations": "",
         "number": 21,
@@ -8047,27 +8033,6 @@
         "instructor": "Oguri, H",
         "locations": "",
         "number": 25,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Pham, H",
-        "locations": "",
-        "number": 26,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Reeves, L",
-        "locations": "",
-        "number": 27,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Ryoo, S",
-        "locations": "",
-        "number": 28,
         "times": "A"
       },
       {
@@ -10015,6 +9980,13 @@
         "instructor": "Sprenger, C",
         "locations": "",
         "number": 6,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Mishra, P",
+        "locations": "",
+        "number": 7,
         "times": "A"
       }
     ],
@@ -12278,7 +12250,7 @@
         "instructor": "Rees, D / Blake, G",
         "locations": "B101 BBB\nB101 BBB\n222 RSC",
         "number": 1,
-        "times": "MW 09:00 - 09:55\nM 19:30 - 20:25\nT 09:00 - 11:55"
+        "times": "MW 09:00 - 09:55\nM 19:00 - 19:55\nT 09:00 - 11:55"
       }
     ],
     "comment": "",
@@ -12776,13 +12748,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Babecki, C",
-        "locations": "",
-        "number": 2,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Caniato, R",
         "locations": "",
         "number": 3,
@@ -12902,13 +12867,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Looi, S",
-        "locations": "",
-        "number": 20,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Makarov, N",
         "locations": "",
         "number": 21,
@@ -12940,27 +12898,6 @@
         "instructor": "Oguri, H",
         "locations": "",
         "number": 25,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Pham, H",
-        "locations": "",
-        "number": 26,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Reeves, L",
-        "locations": "",
-        "number": 27,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Ryoo, S",
-        "locations": "",
-        "number": 28,
         "times": "A"
       },
       {
@@ -13726,6 +13663,13 @@
         "instructor": "Gurnis, M",
         "locations": "",
         "number": 11,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Ng, N",
+        "locations": "",
+        "number": 12,
         "times": "A"
       },
       {
@@ -15007,9 +14951,9 @@
       {
         "grades": "",
         "instructor": "Low, S",
-        "locations": "",
+        "locations": "314 ANB",
         "number": 1,
-        "times": "A"
+        "times": "TR 14:30 - 15:55"
       }
     ],
     "comment": "",
@@ -15154,6 +15098,13 @@
         "instructor": "Heaton, T",
         "locations": "",
         "number": 11,
+        "times": "A"
+      },
+      {
+        "grades": "PASS-FAIL",
+        "instructor": "Ng, N",
+        "locations": "",
+        "number": 12,
         "times": "A"
       },
       {
@@ -21077,7 +21028,7 @@
     "number": "EE/APh 123",
     "sections": [
       {
-        "grades": "",
+        "grades": "LETTER",
         "instructor": "Marandi, A",
         "locations": "B270 MRE",
         "number": 1,
@@ -21273,7 +21224,7 @@
         "instructor": "Rosakis, A",
         "locations": "133 GUG",
         "number": 1,
-        "times": "TR 09:00 - 10:25"
+        "times": "OM,T 11:00 - 11:55"
       }
     ],
     "comment": "Sec 1: Educational Exchange - units (2-0-7) // Sec 2: Vortex Flows in Nature and Industry - units (3-0-6) // OM for section 2 on Monday 1/5 at 9:00am in room 232 Guggenheim",
@@ -22622,13 +22573,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Babecki, C",
-        "locations": "",
-        "number": 2,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Caniato, R",
         "locations": "",
         "number": 3,
@@ -22748,13 +22692,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Looi, S",
-        "locations": "",
-        "number": 20,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Makarov, N",
         "locations": "",
         "number": 21,
@@ -22786,27 +22723,6 @@
         "instructor": "Oguri, H",
         "locations": "",
         "number": 25,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Pham, H",
-        "locations": "",
-        "number": 26,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Reeves, L",
-        "locations": "",
-        "number": 27,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Ryoo, S",
-        "locations": "",
-        "number": 28,
         "times": "A"
       },
       {
@@ -24598,13 +24514,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Babecki, C",
-        "locations": "",
-        "number": 2,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Caniato, R",
         "locations": "",
         "number": 3,
@@ -24724,13 +24633,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Looi, S",
-        "locations": "",
-        "number": 20,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Makarov, N",
         "locations": "",
         "number": 21,
@@ -24762,27 +24664,6 @@
         "instructor": "Oguri, H",
         "locations": "",
         "number": 25,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Pham, H",
-        "locations": "",
-        "number": 26,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Reeves, L",
-        "locations": "",
-        "number": 27,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Ryoo, S",
-        "locations": "",
-        "number": 28,
         "times": "A"
       },
       {
@@ -25843,13 +25724,13 @@
     "sections": [
       {
         "grades": "",
-        "instructor": "Lin, L",
+        "instructor": "Staff",
         "locations": "213 ANB",
         "number": 1,
         "times": "TR 10:30 - 11:55"
       }
     ],
-    "comment": "",
+    "comment": "Course Cancelled",
     "units": [
       3,
       0,
@@ -26598,13 +26479,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Babecki, C",
-        "locations": "",
-        "number": 2,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Caniato, R",
         "locations": "",
         "number": 3,
@@ -26724,13 +26598,6 @@
       },
       {
         "grades": "PASS-FAIL",
-        "instructor": "Looi, S",
-        "locations": "",
-        "number": 20,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
         "instructor": "Makarov, N",
         "locations": "",
         "number": 21,
@@ -26762,27 +26629,6 @@
         "instructor": "Oguri, H",
         "locations": "",
         "number": 25,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Pham, H",
-        "locations": "",
-        "number": 26,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Reeves, L",
-        "locations": "",
-        "number": 27,
-        "times": "A"
-      },
-      {
-        "grades": "PASS-FAIL",
-        "instructor": "Ryoo, S",
-        "locations": "",
-        "number": 28,
         "times": "A"
       },
       {
